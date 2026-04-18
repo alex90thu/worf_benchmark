@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORF 归档面板</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --panel: #ffffff;
+      --panel-2: #f2f5f9;
+      --text: #1d2430;
+      --muted: #64748b;
+      --accent: #1f8f3a;
+      --accent-2: #27b344;
+      --line: #d8e1ea;
+      --danger: #c62828;
+      --warning: #b78200;
+      --chip: #eef4ff;
+      --shadow: 0 10px 28px rgba(16,24,40,.10);
+      --sticky-top: 120px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(39,179,68,.08), transparent 24%),
+        radial-gradient(circle at top right, rgba(39,179,68,.06), transparent 18%),
+        linear-gradient(180deg, #f9fbfe 0%, #f4f7fb 100%);
+      color: var(--text);
+    }
+
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(245,248,252,.95));
+      border-bottom: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    .wrap { max-width: 1600px; margin: 0 auto; padding: 18px 22px; }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand h1 {
+      margin: 0;
+      color: var(--accent);
+      font-size: 26px;
+      letter-spacing: .5px;
+    }
+
+    .brand .meta {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .toolbar {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr auto auto auto auto;
+      gap: 10px;
+      align-items: center;
+      margin-top: 14px;
+    }
+
+    .toolbar input, .toolbar select, .toolbar button {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 11px 12px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .toolbar input::placeholder { color: #6b7280; }
+    .toolbar button {
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .toolbar button.primary {
+      background: linear-gradient(180deg, #2f9b44, #238136);
+      border-color: #2c8b40;
+      color: #f4fff5;
+    }
+    .toolbar button.secondary {
+      background: linear-gradient(180deg, #ffffff, #eef3f8);
+    }
+    .toolbar button.danger {
+      background: linear-gradient(180deg, #ffefef, #ffe3e3);
+      border-color: #efb0b0;
+      color: #8d1d1d;
+    }
+
+    .statusline {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .pill {
+      background: var(--chip);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    main { max-width: 1600px; margin: 0 auto; padding: 16px 22px 28px; }
+
+    .table-wrap {
+      background: rgba(255,255,255,.96);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    thead th {
+      position: static;
+      background: linear-gradient(180deg, #eef4f8, #e6edf5);
+      color: #1d2430;
+      text-align: left;
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    tbody td {
+      border-bottom: 1px solid #e6edf5;
+      padding: 11px 12px;
+      vertical-align: top;
+    }
+
+    tbody tr:nth-child(odd) { background: rgba(39,179,68,.025); }
+    tbody tr:hover { background: rgba(39,179,68,.08); }
+
+    .name {
+      font-weight: 700;
+      color: #17311d;
+      line-height: 1.35;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 3px;
+      word-break: break-all;
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: var(--chip);
+      border: 1px solid var(--line);
+      color: #2c3a49;
+      font-size: 12px;
+      margin-right: 6px;
+      margin-bottom: 4px;
+    }
+    .chip.good { color: #1f7a31; border-color: rgba(39,179,68,.35); background: #eefaf1; }
+    .chip.bad { color: #b42318; border-color: rgba(196,40,40,.35); background: #fff1f1; }
+    .chip.warn { color: #9a6700; border-color: rgba(183,130,0,.35); background: #fff8e8; }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .actions a, .actions button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #f5f8fb;
+      color: var(--text);
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .actions a.primary { background: linear-gradient(180deg, #eaf9ef, #dff4e4); border-color: #8cd19a; color: #145c26; }
+    .actions a:hover, .actions button:hover { filter: brightness(1.07); }
+
+    .checkbox-cell { width: 40px; text-align: center; }
+    .right { text-align: right; }
+    .small { font-size: 12px; color: var(--muted); }
+    .empty {
+      padding: 48px 24px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .progress {
+      height: 8px;
+      background: #e8eef5;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      width: 220px;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .progress > span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #2f9b44, #61d36c);
+      transition: width .25s ease;
+    }
+
+    .footnote {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 1200px) {
+      .toolbar { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 800px) {
+      .toolbar { grid-template-columns: 1fr; }
+      table { font-size: 13px; }
+      .actions { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <h1>WORF 归档中心</h1>
+        <div class="meta">中文界面 · 浅色主题 · 多选打包下载 · 归档目录浏览</div>
+      </div>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="搜索 run / window / summary / 目录..." />
+        <select id="sortBy">
+          <option value="name">按名称排序</option>
+          <option value="mtime_desc">按修改时间倒序</option>
+          <option value="mtime_asc">按修改时间正序</option>
+          <option value="size_desc">按大小倒序</option>
+          <option value="size_asc">按大小正序</option>
+        </select>
+        <button class="secondary" id="refreshBtn">刷新</button>
+        <button class="primary" id="downloadBatchBtn">下载所选（合并 zip）</button>
+        <button class="secondary" id="downloadSeparateBtn">下载所选（分别 zip）</button>
+        <button class="danger" id="clearSelectionBtn">清空选择</button>
+      </div>
+      <div class="statusline">
+        <span class="pill">归档根目录：<span id="archiveRoot">加载中...</span></span>
+        <span class="pill">run 数：<strong id="runCount">0</strong></span>
+        <span class="pill">已选：<strong id="selectedCount">0</strong></span>
+        <span class="pill">缺少 enrichment：<strong id="missingCount">0</strong></span>
+        <span class="pill">批量进度：<span class="progress"><span id="progressBar"></span></span> <span id="progressText" class="small">0%</span></span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="checkbox-cell"><input type="checkbox" id="selectAll" title="全选/全不选" /></th>
+            <th>Run</th>
+            <th>Window</th>
+            <th>文件数</th>
+            <th>大小</th>
+            <th>产物</th>
+            <th>修改时间</th>
+            <th class="right">操作</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr><td colspan="8" class="empty">加载中...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footnote">
+      提示：勾选左侧复选框可多选；使用 <em>合并 zip</em> 可以把选中的 run 合成一个压缩包，
+      使用 <em>分别 zip</em> 可以为每个选中的 run 单独下载压缩包。
+    </div>
+  </main>
+
+  <script>
+    const state = {
+      runs: [],
+      filtered: [],
+      selected: new Set(),
+      archiveRoot: '',
+    };
+
+    const els = {
+      tbody: document.getElementById('tbody'),
+      search: document.getElementById('search'),
+      sortBy: document.getElementById('sortBy'),
+      selectAll: document.getElementById('selectAll'),
+      refreshBtn: document.getElementById('refreshBtn'),
+      downloadBatchBtn: document.getElementById('downloadBatchBtn'),
+      downloadSeparateBtn: document.getElementById('downloadSeparateBtn'),
+      clearSelectionBtn: document.getElementById('clearSelectionBtn'),
+      archiveRoot: document.getElementById('archiveRoot'),
+      runCount: document.getElementById('runCount'),
+      selectedCount: document.getElementById('selectedCount'),
+      missingCount: document.getElementById('missingCount'),
+      progressBar: document.getElementById('progressBar'),
+      progressText: document.getElementById('progressText'),
+    };
+
+    function fmtBytes(bytes) {
+      const units = ['B','KB','MB','GB','TB'];
+      let n = bytes || 0;
+      let i = 0;
+      while (n >= 1024 && i < units.length - 1) { n /= 1024; i++; }
+      return `${n.toFixed(i === 0 ? 0 : 2)} ${units[i]}`;
+    }
+
+    function fmtTime(ts) {
+      if (!ts) return '-';
+      const d = new Date(ts * 1000);
+      return d.toLocaleString();
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#39;');
+    }
+
+    function render() {
+      const q = els.search.value.trim().toLowerCase();
+      let list = [...state.runs];
+
+      if (q) {
+        list = list.filter(r => [
+          r.name, r.path, r.window, r.file_count, r.size_human,
+          ...(r.artifacts || []).map(a => a.name),
+          ...(r.artifacts || []).map(a => a.type)
+        ].join(' ').toLowerCase().includes(q));
+      }
+
+      const sortBy = els.sortBy.value;
+      list.sort((a, b) => {
+        if (sortBy === 'mtime_desc') return b.mtime - a.mtime;
+        if (sortBy === 'mtime_asc') return a.mtime - b.mtime;
+        if (sortBy === 'size_desc') return b.size - a.size;
+        if (sortBy === 'size_asc') return a.size - b.size;
+        return a.name.localeCompare(b.name);
+      });
+
+      state.filtered = list;
+      els.runCount.textContent = state.runs.length;
+      els.selectedCount.textContent = state.selected.size;
+      els.missingCount.textContent = state.runs.filter(r => !(r.has_enrichment_summary)).length;
+      els.selectAll.checked = list.length > 0 && list.every(r => state.selected.has(r.name));
+
+      if (!list.length) {
+        els.tbody.innerHTML = '<tr><td colspan="8" class="empty">没有找到 run</td></tr>';
+        return;
+      }
+
+      els.tbody.innerHTML = list.map(r => {
+        const artifacts = [];
+        artifacts.push(`<span class="chip ${r.has_enrichment_summary ? 'good' : 'bad'}">enrichment ${r.has_enrichment_summary ? '存在' : '缺失'}</span>`);
+        artifacts.push(`<span class="chip ${r.has_target_counts ? 'good' : 'warn'}">target_counts ${r.has_target_counts ? '存在' : '缺失'}</span>`);
+        artifacts.push(`<span class="chip ${r.has_filtered ? 'good' : 'warn'}">filtered ${r.has_filtered ? '存在' : '缺失'}</span>`);
+        artifacts.push(`<span class="chip">json ${r.has_json ? '有' : '无'}</span>`);
+        artifacts.push(`<span class="chip">parquet ${r.parquet_count}</span>`);
+
+        return `
+          <tr>
+            <td class="checkbox-cell"><input type="checkbox" data-run="${escapeHtml(r.name)}" ${state.selected.has(r.name) ? 'checked' : ''} /></td>
+            <td>
+              <div class="name">${escapeHtml(r.name)}</div>
+              <div class="sub">${escapeHtml(r.path)}</div>
+            </td>
+            <td>${escapeHtml(r.window || '-')}</td>
+            <td>
+              <div>${r.file_count} 个文件</div>
+              <div class="small">${r.parquet_count} parquet · ${r.json_count} json</div>
+            </td>
+            <td>${escapeHtml(r.size_human)}</td>
+            <td>${artifacts.join(' ')}</td>
+            <td>${escapeHtml(fmtTime(r.mtime))}</td>
+            <td class="right">
+              <div class="actions" style="justify-content:flex-end;">
+                <a class="primary" href="/api/download/${encodeURIComponent(r.name)}">Zip</a>
+                <button onclick="copyPath('${escapeHtml(r.path)}')">复制路径</button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      document.querySelectorAll('input[data-run]').forEach(cb => {
+        cb.addEventListener('change', () => {
+          if (cb.checked) state.selected.add(cb.dataset.run);
+          else state.selected.delete(cb.dataset.run);
+          renderSelectionStats();
+        });
+      });
+    }
+
+    function renderSelectionStats() {
+      els.selectedCount.textContent = state.selected.size;
+      els.selectAll.checked = state.filtered.length > 0 && state.filtered.every(r => state.selected.has(r.name));
+    }
+
+    function copyPath(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        els.progressText.textContent = '路径已复制';
+        setTimeout(() => els.progressText.textContent = `${Math.round(parseFloat(els.progressBar.style.width) || 0)}%`, 800);
+      });
+    }
+    window.copyPath = copyPath;
+
+    async function fetchRuns() {
+      els.tbody.innerHTML = '<tr><td colspan="8" class="empty">Loading...</td></tr>';
+      const res = await fetch('/api/runs');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const payload = await res.json();
+      state.runs = payload.runs || [];
+      state.archiveRoot = payload.archive_root || '';
+      els.archiveRoot.textContent = state.archiveRoot || '-';
+      render();
+    }
+
+    function selectedRuns() {
+      return [...state.selected].filter(name => state.runs.some(r => r.name === name));
+    }
+
+    function setProgress(pct) {
+      const n = Math.max(0, Math.min(100, pct));
+      els.progressBar.style.width = `${n}%`;
+      els.progressText.textContent = `${Math.round(n)}%`;
+    }
+
+    async function downloadBlob(url, filename) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const blob = await res.blob();
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(a.href);
+    }
+
+    async function downloadCombined() {
+      const runs = selectedRuns();
+      if (!runs.length) return alert('请先选择 run');
+      const q = encodeURIComponent(runs.join(','));
+      await downloadBlob(`/api/download-batch?runs=${q}`, `worf_archive_batch_${new Date().toISOString().replaceAll(':', '').replaceAll('.', '')}.zip`);
+    }
+
+    async function downloadSeparate() {
+      const runs = selectedRuns();
+      if (!runs.length) return alert('请先选择 run');
+      let done = 0;
+      for (const run of runs) {
+        setProgress((done / runs.length) * 100);
+        await downloadBlob(`/api/download/${encodeURIComponent(run)}`, `${run}.zip`);
+        done += 1;
+      }
+      setProgress(100);
+      setTimeout(() => setProgress(0), 1000);
+    }
+
+    els.search.addEventListener('input', render);
+    els.sortBy.addEventListener('change', render);
+    els.refreshBtn.addEventListener('click', fetchRuns);
+    els.selectAll.addEventListener('change', () => {
+      const visible = state.filtered.map(r => r.name);
+      if (els.selectAll.checked) visible.forEach(name => state.selected.add(name));
+      else visible.forEach(name => state.selected.delete(name));
+      renderSelectionStats();
+      render();
+    });
+    els.clearSelectionBtn.addEventListener('click', () => {
+      state.selected.clear();
+      renderSelectionStats();
+      render();
+    });
+    els.downloadBatchBtn.addEventListener('click', downloadCombined);
+    els.downloadSeparateBtn.addEventListener('click', downloadSeparate);
+
+    fetchRuns().catch(err => {
+      els.tbody.innerHTML = `<tr><td colspan="8" class="empty">加载失败：${escapeHtml(err.message)}</td></tr>`;
+    });
+  </script>
+</body>
+</html>

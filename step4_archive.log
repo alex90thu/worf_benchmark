@@ -1,0 +1,122 @@
+2026-04-15T12:22:45.159191 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:22:45.521583 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:22:46.441937 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:27:14.806713 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:27:15.326560 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:27:17.039691 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:30:17.808949 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:30:18.244882 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T12:30:22.848689 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:11:45.533231 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:11:45.633583 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:11:46.366914 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:16:14.177462 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:16:14.538742 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:16:20.002417 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:19:25.611282 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:19:32.605157 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T13:19:37.895381 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T14:36:28.936608 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T14:37:01.196494 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T14:37:17.147874 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T17:30:36.896452 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T17:30:37.227381 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T17:35:09.845388 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T17:35:24.876417 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T17:38:23.285019 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T17:38:24.004431 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T18:50:41.966839 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T18:52:12.414678 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:49:29.858803 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:49:30.571299 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:49:31.502972 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:49:31.520418 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:49:31.886522 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:54:15.542660 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:54:19.241305 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:54:23.587135 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:54:23.783292 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:54:24.637795 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:57:23.164549 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w500, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:57:33.807352 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w150, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:57:34.839110 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w300, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:57:34.859272 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w1000, archive_dir=/data/guozehua/worf_archive
+2026-04-15T21:57:35.051706 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260414112214_w200, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:42:43.660072 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224120_w150_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:43:06.900537 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224140_w200_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:43:24.382575 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224200_w300_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:43:46.973636 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224220_w500_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:44:07.786847 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224240_w1000_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:44:58.845473 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224321_w150_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:45:16.213122 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224341_w200_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:45:29.983308 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224401_w300_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:45:59.097714 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224421_w500_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:46:18.070151 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_20260415224441_w1000_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:47:11.370303 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224105_w150_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:47:20.142489 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224125_w200_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:47:39.203616 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224145_w300_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:48:24.948538 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224205_w500_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:48:32.499130 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224225_w1000_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:07.382369 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224346_w300_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:07.404712 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224326_w200_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:07.455218 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224306_w150_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:23.091855 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224110_w150_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:32.390847 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224406_w500_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:47.947815 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T SA_20260415224426_w1000_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:47.972426 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224130_w200_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:50:55.997879 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224150_w300_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:51:15.683972 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224210_w500_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:51:51.245147 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224230_w1000_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:52:27.013834 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224311_w150_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:52:47.635568 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224331_w200_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:53:51.601649 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224351_w300_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:54:10.508511 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224411_w500_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-15T22:54:22.165976 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_20260415224431_w1000_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T00:08:41.189551 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260415224416_w500_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T00:08:53.340841 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260415224336_w200_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T00:08:57.145543 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260415224235_w1000_20260415_224103, archive_dir=/data/guozehua/worf_archive
+2026-04-16T00:09:10.982224 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260415224436_w1000_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T00:09:55.655603 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260415224356_w300_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T15:19:16.129292 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260416135523_w150_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T15:19:45.325620 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260416135452_w150_20260415_224304, archive_dir=/data/guozehua/worf_archive
+2026-04-16T15:53:40.229651 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_20260416143159_w150_20260416_143159, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:23.260003 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_input_sites_300, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:23.850131 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_input_sites_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:23.926635 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_input_sites_200, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:24.018944 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_input_sites_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:25.990338 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_input_sites_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:31.544601 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:31.855214 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_300, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:32.651695 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_200, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:33.054581 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:22:34.386194 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260407WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:15.309210 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_input_sites_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:16.034211 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_input_sites_300, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:16.460688 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_unmarked_sites_annotated_with_gtf_plus_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:17.518707 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_input_sites_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:17.552813 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_input_sites_200, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:18.638593 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_input_sites_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:18.652318 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_unmarked_sites_annotated_with_gtf_plus_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:24.640443 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_unmarked_sites_annotated_with_gtf_plus_200, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:33.645706 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_unmarked_sites_annotated_with_gtf_plus_300, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:27:34.027524 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260405WORF-T_SA_unmarked_sites_annotated_with_gtf_plus_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:20.176410 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_input_sites_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:26.827587 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_input_sites_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:31.553433 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_input_sites_300, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:32.621783 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_300, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:32.798956 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_input_sites_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:33.559924 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:35.286147 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:35.425308 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_200, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:36.437126 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_input_sites_200, archive_dir=/data/guozehua/worf_archive
+2026-04-16T17:30:43.717331 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260404WORF-SNAP_unmarked_sites_annotated_with_gtf_plus_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T18:44:14.239626 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_unmarked_sites_annotated_with_gtf_plus_500, archive_dir=/data/guozehua/worf_archive
+2026-04-16T18:44:32.061452 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_input_sites_150, archive_dir=/data/guozehua/worf_archive
+2026-04-16T18:45:29.271171 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_input_sites_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-16T18:46:47.256849 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_unmarked_sites_annotated_with_gtf_plus_1000, archive_dir=/data/guozehua/worf_archive
+2026-04-17T11:32:38.101667 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_unmarked_sites_annotated_with_gtf_plus_150, archive_dir=/data/guozehua/worf_archive
+2026-04-17T11:32:53.269435 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_input_sites_300, archive_dir=/data/guozehua/worf_archive
+2026-04-17T11:33:21.436510 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_unmarked_sites_annotated_with_gtf_plus_200, archive_dir=/data/guozehua/worf_archive
+2026-04-17T11:33:35.796266 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_input_sites_200, archive_dir=/data/guozehua/worf_archive
+2026-04-17T11:33:41.568065 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_input_sites_500, archive_dir=/data/guozehua/worf_archive
+2026-04-17T11:34:01.948051 - Archive success: task_dir=/data/lulab_commonspace/guozehua/worf_benchmark/20260127human_geneNGS_unmarked_sites_annotated_with_gtf_plus_300, archive_dir=/data/guozehua/worf_archive
