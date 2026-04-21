@@ -108,6 +108,7 @@ class Step1Request(BaseModel):
     min_mapq: int = 0
     progress_every: int = 1_000_000
     compression: Literal["snappy", "gzip", "brotli", "none"] = "snappy"
+    step2_mode: Literal["step2", "step2_1"] = "step2_1"
 
 
 class Step2Request(BaseModel):
@@ -265,6 +266,8 @@ def _run_step1(request: Step1Request) -> tuple[CommandResult, str]:
             str(request.progress_every),
             "--compression",
             request.compression,
+            "--step2-mode",
+            request.step2_mode,
         ],
     )
     actual_output = _extract_step1_actual_output(result) or output
@@ -275,7 +278,7 @@ def _run_step2(request: Step2Request, artifacts: dict[str, str]) -> tuple[Comman
     request, output = _resolve_step2(request, artifacts)
     result = _run_script(
         2,
-        "step2_match_targets.py",
+        "step2_1_match_targets.py",
         [
             "--reads-parquet",
             request.reads_parquet or "",
@@ -512,7 +515,7 @@ def _run_pipeline_background(job_id: str, request: PipelineRunRequest):
                     raise HTTPException(status_code=400, detail="step1 configuration is required when start_step <= 1")
                 # resolve and run
                 req, output = _resolve_step1(request.step1)
-                result = _run_script_for_job(1, "step1_extract_reads.py", ["--bam", req.bam, "--output", output, "--min-mapq", str(req.min_mapq), "--progress-every", str(req.progress_every), "--compression", req.compression], job)
+                result = _run_script_for_job(1, "step1_extract_reads.py", ["--bam", req.bam, "--output", output, "--min-mapq", str(req.min_mapq), "--progress-every", str(req.progress_every), "--compression", req.compression, "--step2-mode", req.step2_mode], job)
                 actual_output = _extract_step1_actual_output(result) or output
                 artifacts["reads_parquet"] = actual_output
             elif step == 2:
@@ -521,7 +524,7 @@ def _run_pipeline_background(job_id: str, request: PipelineRunRequest):
                     raise HTTPException(status_code=400, detail="step2 configuration is required")
                 # resolve using artifacts
                 req, output = _resolve_step2(step_request, artifacts)
-                result = _run_script_for_job(2, "step2_match_targets.py", ["--reads-parquet", req.reads_parquet or "", "--target-csv", req.target_csv, "--output", output, "--window", str(req.window), "--mapq-threshold", str(req.mapq_threshold)], job)
+                result = _run_script_for_job(2, "step2_1_match_targets.py", ["--reads-parquet", req.reads_parquet or "", "--target-csv", req.target_csv, "--output", output, "--window", str(req.window), "--mapq-threshold", str(req.mapq_threshold)], job)
                 artifacts["target_counts"] = output
             elif step == 3:
                 step_request = request.step3 or Step3Request()

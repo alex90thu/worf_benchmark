@@ -19,7 +19,8 @@ def step1(args):
         "--output", args.output,
         "--min-mapq", str(args.min_mapq),
         "--progress-every", str(args.progress_every),
-        "--compression", args.compression
+        "--compression", args.compression,
+        "--step2-mode", args.step2_mode,
     ]
     print(f"[Step1] Executing: {' '.join(cmd)}")
     subprocess.run(cmd)
@@ -28,7 +29,7 @@ def step2(args):
     """Step 2: 将 reads 与目标基因匹配"""
     import subprocess
     cmd = [
-        "python", "step2_match_targets.py",
+        "python", "step2_1_match_targets.py",
         "--reads-parquet", args.reads_parquet,
         "--target-csv", args.target_csv,
         "--output", args.output,
@@ -92,6 +93,7 @@ def main():
     p1.add_argument("--min-mapq", type=int, default=0, help="最小 MAPQ 阈值（默认: 0）")
     p1.add_argument("--progress-every", type=int, default=1000000, help="每处理 N 条记录打印一次进度（默认: 1000000）")
     p1.add_argument("--compression", default="snappy", choices=["snappy", "gzip", "brotli", "none"], help="Parquet 压缩方式（默认: snappy）")
+    p1.add_argument("--step2-mode", default="step2_1", choices=["step2", "step2_1"], help="记录默认step2路线（默认: step2_1）")
     p1.set_defaults(func=step1)
 
     # ========== Step 2 ==========

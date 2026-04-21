@@ -156,11 +156,19 @@ def main():
         choices=["now", "parent_mtime", "bam_mtime"],
         help="Timestamp source for inferred task_id (default: now)",
     )
+    parser.add_argument(
+        "--step2-mode",
+        default="step2_1",
+        choices=["step2", "step2_1", "step2.1"],
+        help="Default step2 matcher route recorded in metadata (default: step2_1)",
+    )
     args = parser.parse_args()
 
     if not os.path.exists(args.bam):
         print(f"[ERROR] BAM file not found: {args.bam}", file=sys.stderr)
         return 1
+
+    step2_mode = "step2_1" if args.step2_mode == "step2.1" else args.step2_mode
 
     # New naming rule: sample_[TARGET_CSV]_[window]
     # Example: UDI001_unmarked_sites_annotated_with_gtf_plus_150
@@ -334,6 +342,7 @@ def main():
                 "compression": args.compression,
                 "target_csv": args.target_csv,
                 "window": args.window,
+                "step2_mode": step2_mode,
                 "resolved_compression": compression,
                 "base_output_dir": base_output_dir,
                 "task_dir": task_dir,
